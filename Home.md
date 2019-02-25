@@ -10,11 +10,17 @@ Coming into the lab, the robot was already assembled according to the instructio
 There were two types of testing for this lab; The '20/20 Vision' Test and the 'Move It, Move It' tests. For the 20/20 testing, the line followers were tested by applying a voltage meter across the output and ground ports on the sensors to find the output voltage from both the left and right sensors i ambient light on the counter, with a bright flashlight, completely covered, on the white floor tiles, and over the black electrical tape. We then wrote a code so that it would display an "X" or "O" before the sensor's voltage value depending if it detected it was over the black electrical tape or not. The second part of the testing involved writing various Arduino codes to control both motors for the speed, direction, and actions based on the environment it was driving in. These codes were first verified in Arduino and tested before the TA to ensure the robot followed the specified motion and speed for each step.
 # Test Results
 Seen in these results is the results from the line sensor checks as well as the coding for each part of the testing for the robot. The robot successfully passed each required step and functionality was approved by the TA. 
+
 Sensor Values:
+
 Slow, Medium, and Fast straight line speed control:
+
 10 Foot Speed/Time Tests:
+
 Square Turning:
+
 10 Foot Forward, 10 Foot Reverse:
+
 Forward Drive and Stop Over Tape:
 
 # Discussion
