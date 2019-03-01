@@ -11,39 +11,41 @@ There were two types of testing for this lab; The '20/20 Vision' Test and the 'M
 # Test Results
 Seen in these results is the results from the line sensor checks as well as the coding for each part of the testing for the robot. The robot successfully passed each required step and functionality was approved by the TA. 
 
-Sensor Values:
+**Sensor Values:**
 
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6data.png)
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6part1.png)
 
-Slow, Medium, and Fast straight line speed control:
+**Slow, Medium, and Fast straight line speed control:**
 
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart6slow.png)
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart6medium.png)
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart6fast.png)
 
-10 Foot Speed/Time Tests:
+**10 Foot Speed/Time Tests:**
 
 **Slow:** 28 seconds
+
 **Medium:** 11 Seconds
+
 **Fast:** 5 Seconds
 
-Directional Turning:
+**Directional Turning:**
 
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart8forward.png)
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart8reverse.png)
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart8left.png)
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart8right.png)
 
-Square Turning:
+**Square Turning:**
 
 https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart9square.png
 
-10 Foot Forward, 10 Foot Reverse:
+**10 Foot Forward, 10 Foot Reverse:**
 
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart10%2611.png)
 
-Forward Drive and Stop Over Tape:
+**Forward Drive and Stop Over Tape:**
 
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart12%2613.png)
 
