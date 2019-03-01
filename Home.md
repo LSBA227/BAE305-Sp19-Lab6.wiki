@@ -13,9 +13,14 @@ Seen in these results is the results from the line sensor checks as well as the 
 
 Sensor Values:
 
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6data.png)
+
 Slow, Medium, and Fast straight line speed control:
 
 10 Foot Speed/Time Tests:
+Slow: 28 seconds
+Medium: 11 Seconds
+Fast: 5 Seconds
 
 Square Turning:
 
