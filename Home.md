@@ -14,19 +14,38 @@ Seen in these results is the results from the line sensor checks as well as the 
 Sensor Values:
 
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6data.png)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6part1.png)
 
 Slow, Medium, and Fast straight line speed control:
 
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart6slow.png)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart6medium.png)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart6fast.png)
+
 10 Foot Speed/Time Tests:
-Slow: 28 seconds
-Medium: 11 Seconds
-Fast: 5 Seconds
+
+**Slow:** 28 seconds
+**Medium:** 11 Seconds
+**Fast:** 5 Seconds
+
+Directional Turning:
+
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart8forward.png)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart8reverse.png)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart8left.png)
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart8right.png)
 
 Square Turning:
 
+https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart9square.png
+
 10 Foot Forward, 10 Foot Reverse:
 
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart10%2611.png)
+
 Forward Drive and Stop Over Tape:
+
+![](https://github.com/LSBA227/BAE305-Sp19-Lab6/blob/master/lab6datapart12%2613.png)
 
 # Discussion
 Testing went fairly smooth for this lab. We incurred some coding issues at first but were able to find and correct our mistakes as we went through each step. While completing our testing, we found several key pieces of information that allowed our code to be successful. One critical finding was that cutoff voltage for the line sensors to detect whether or not they were over the black electrical tape was 4.8V. Another finding was the minimum output for the PWM that would allow our robot to move forward continuously was 75. We were able to have it move at lower values, however it would stall due to friction with the floor and required a push to have it continue moving. Overall, this lab provided a very hands-on learning experience in coding as well as an understanding of the operation of our robot so we can better write coding for specified speeds and movements of the machine.
